@@ -43,7 +43,7 @@ frontend:
 
 [![Ouvrir dans le Marketplace / HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Robote7701&repository=console-crt-theme&category=theme)
 
-1. HACS → **⋮** → Dépôts personnalisés → `https://github.com/Robote7701/console-crt-theme`, catégorie **Thème**, puis **Télécharger**.
+1. Dans **HACS**, cherche **Console CRT** (le thème fait partie de la liste par défaut), puis **Télécharger**. S'il n'apparaît pas : HACS → **⋮** → Dépôts personnalisés → `https://github.com/Robote7701/console-crt-theme`, catégorie **Thème**.
 2. Recharge les thèmes : Outils de développement → Actions → `frontend.reload_themes`.
 3. **Polices** (recommandé) : Paramètres → Tableaux de bord → **⋮** → Ressources → **Ajouter**, URL `https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap`, type **Feuille de style**. Sans elles, le thème utilise une police monospace du système.
 4. Choisis le thème, `Console CRT` (avec la séquence d'initialisation) ou `Console CRT (no intro)` (sans) :
@@ -80,7 +80,7 @@ A Home Assistant theme styled like a **1970s–80s starship console**: near-blac
 
 **Requirements:** [card-mod](https://github.com/thomasloven/lovelace-card-mod) for the effects (without it, only the colours apply), and `frontend: themes: !include_dir_merge_named themes` in `configuration.yaml`.
 
-**Install:** HACS → Custom repositories → `https://github.com/Robote7701/console-crt-theme`, category **Theme** → Download → run `frontend.reload_themes`. For the fonts, add `https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap` as a **Stylesheet** dashboard resource. Then pick `Console CRT` or `Console CRT (no intro)` in your profile, or set it on a single view.
+**Install:** search for **Console CRT** in HACS → Download → run `frontend.reload_themes`. Not showing up? Add it as a custom repository: HACS → **⋮** → **Custom repositories** → `https://github.com/Robote7701/console-crt-theme`, category **Theme**. For the fonts, add `https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap` as a **Stylesheet** dashboard resource. Then pick `Console CRT` or `Console CRT (no intro)` in your profile, or set it on a single view.
 
 **What it does:** square cards with thin borders, a green top bar on large cards, uppercase green section headings with a `>` prefix, softened named colours, scanlines, green glow, dark edges, subtle flicker and a short command-line boot sequence (optional: pick `Console CRT (no intro)` to skip it, or set `crt-boot-display: none`). Respects the system "reduce motion" setting. Customise colours and effects in `themes/console-crt.yaml`.
 
